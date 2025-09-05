@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AppMotivacional</string>
+    <string name="title_activity_main">AppMotivacional</string>
+    <string name="package_name">com.tuusuario.appmotivacional</string>
+    <string name="custom_url_scheme">com.tuusuario.appmotivacional</string>
+</resources>
